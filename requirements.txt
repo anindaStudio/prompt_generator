@@ -1,0 +1,7 @@
+streamlit
+transformers
+torch
+Pillowstreamlit
+transformers
+torch
+Pillow
